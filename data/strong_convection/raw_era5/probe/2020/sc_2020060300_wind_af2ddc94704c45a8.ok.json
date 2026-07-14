@@ -1,0 +1,55 @@
+{
+  "request_id": "sc_2020060300_wind_af2ddc94704c45a8",
+  "cache_key": "af2ddc94704c45a8",
+  "dataset": "reanalysis-era5-single-levels",
+  "request": {
+    "product_type": [
+      "reanalysis"
+    ],
+    "variable": [
+      "10m_u_component_of_wind",
+      "10m_v_component_of_wind"
+    ],
+    "year": [
+      "2020"
+    ],
+    "month": [
+      "06"
+    ],
+    "day": [
+      "03"
+    ],
+    "time": [
+      "00:00",
+      "01:00",
+      "02:00",
+      "03:00",
+      "04:00",
+      "05:00",
+      "06:00",
+      "07:00",
+      "08:00",
+      "09:00",
+      "10:00",
+      "11:00",
+      "12:00",
+      "13:00",
+      "14:00",
+      "15:00"
+    ],
+    "area": [
+      30.83333,
+      114.01667,
+      30.33333,
+      114.51667
+    ],
+    "data_format": "netcdf",
+    "download_format": "unarchived"
+  },
+  "actual_variables_requested": [
+    "10m_u_component_of_wind",
+    "10m_v_component_of_wind"
+  ],
+  "validated_at": "2026-07-14T08:35:04.816141+08:00",
+  "file_size": 34153
+}

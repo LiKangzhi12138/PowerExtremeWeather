@@ -1,0 +1,85 @@
+# Independent CDS ERA5 strong-convection-proxy configuration.
+# This file never controls or overwrites the original Open-Meteo temperature workflows.
+method_version: "strong-convection-proxy-era5-v1.1"
+timezone: "Asia/Shanghai"
+
+baseline_start: "1991-01-01"
+baseline_end: "2020-12-31"
+threshold_window_days: 15
+expanded_window_days: 30
+min_threshold_samples: 120
+wet_day_threshold_mm: 1.0
+compound_time_window_hours: 6
+quantile_interpolation: "linear"
+
+dataset: "reanalysis-era5-single-levels"
+product_type: "reanalysis"
+data_format: "netcdf"
+download_format: "unarchived"
+dataset_version: "CDS ERA5 single levels 0.25 degree"
+
+core_variables:
+  total_precipitation: "total_precipitation"
+  u10: "10m_u_component_of_wind"
+  v10: "10m_v_component_of_wind"
+  instantaneous_10m_wind_gust: "instantaneous_10m_wind_gust"
+gust_fallback_variables:
+  - "10m_wind_gust_since_previous_post_processing"
+variable_groups:
+  precipitation:
+    - "total_precipitation"
+  wind:
+    - "10m_u_component_of_wind"
+    - "10m_v_component_of_wind"
+  gust:
+    - "instantaneous_10m_wind_gust"
+
+request_chunk:
+  default_unit: "month"
+  fallback_days: [15, 7, 1]
+  split_variables_on_cost_limit: true
+  split_space_on_cost_limit: true
+  max_split_depth: 8
+
+probe:
+  city: "武汉市"
+  local_start_date: "2020-06-01"
+  local_end_date: "2020-06-03"
+  area_half_width_deg: 0.25
+  require_complete_local_days: 3
+
+regional_download:
+  use_city_bbox: true
+  margin_deg: 0.25
+
+retry:
+  max_attempts: 5
+  initial_delay_seconds: 2
+  max_delay_seconds: 60
+  jitter_seconds: 1
+  retry_http_status: [429, 500, 502, 503, 504]
+request_timeout_seconds: 900
+
+cache:
+  validate_before_reuse: true
+  use_atomic_rename: true
+  temporary_suffix: ".part"
+  write_ok_manifest: true
+
+download:
+  max_concurrent_requests: 1
+  fail_fast_on_core_variable_missing: true
+
+quality:
+  required_hours_per_local_day: 24
+  negative_precip_tolerance_mm: 0.000001
+  max_reasonable_wind_ms: 100.0
+  max_reasonable_gust_ms: 150.0
+  grid_distance_warning_km: 30.0
+  grid_distance_stop_km: 100.0
+
+# Compatibility aliases used by the established daily-quality functions.
+negative_precipitation_tolerance_mm: 0.000001
+max_reasonable_wind_ms: 100.0
+max_reasonable_gust_ms: 150.0
+grid_distance_warning_km: 30.0

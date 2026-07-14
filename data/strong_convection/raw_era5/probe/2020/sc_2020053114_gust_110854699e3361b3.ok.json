@@ -1,0 +1,47 @@
+{
+  "request_id": "sc_2020053114_gust_110854699e3361b3",
+  "cache_key": "110854699e3361b3",
+  "dataset": "reanalysis-era5-single-levels",
+  "request": {
+    "product_type": [
+      "reanalysis"
+    ],
+    "variable": [
+      "instantaneous_10m_wind_gust"
+    ],
+    "year": [
+      "2020"
+    ],
+    "month": [
+      "05"
+    ],
+    "day": [
+      "31"
+    ],
+    "time": [
+      "14:00",
+      "15:00",
+      "16:00",
+      "17:00",
+      "18:00",
+      "19:00",
+      "20:00",
+      "21:00",
+      "22:00",
+      "23:00"
+    ],
+    "area": [
+      30.83333,
+      114.01667,
+      30.33333,
+      114.51667
+    ],
+    "data_format": "netcdf",
+    "download_format": "unarchived"
+  },
+  "actual_variables_requested": [
+    "instantaneous_10m_wind_gust"
+  ],
+  "validated_at": "2026-07-14T08:28:58.922789+08:00",
+  "file_size": 25263
+}

@@ -1,0 +1,14 @@
+{
+  "preferred_dataset": "reanalysis-era5-single-levels-timeseries",
+  "fallback_dataset": "reanalysis-era5-single-levels",
+  "required_core_variables": [
+    "total_precipitation",
+    "10m_u_component_of_wind",
+    "10m_v_component_of_wind",
+    "instantaneous_10m_wind_gust"
+  ],
+  "preferred_dataset_preflight": "不采用：ERA5 time-series 参数清单不含 10 m 阵风",
+  "selected_dataset": "reanalysis-era5-single-levels",
+  "selection_reason": "fallback_dataset 同时请求总降水、10 m U/V 风和 10 m 阵风",
+  "checked_at": "2026-07-14T07:54:00.381919+08:00"
+}

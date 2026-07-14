@@ -1,0 +1,38 @@
+{
+  "request_id": "sc_2020053116_connectivity_285f194a038b9974",
+  "cache_key": "285f194a038b9974",
+  "dataset": "reanalysis-era5-single-levels",
+  "request": {
+    "product_type": [
+      "reanalysis"
+    ],
+    "variable": [
+      "total_precipitation"
+    ],
+    "year": [
+      "2020"
+    ],
+    "month": [
+      "05"
+    ],
+    "day": [
+      "31"
+    ],
+    "time": [
+      "16:00"
+    ],
+    "area": [
+      30.83333,
+      114.01667,
+      30.33333,
+      114.51667
+    ],
+    "data_format": "netcdf",
+    "download_format": "unarchived"
+  },
+  "actual_variables_requested": [
+    "total_precipitation"
+  ],
+  "validated_at": "2026-07-14T08:28:16.965515+08:00",
+  "file_size": 25581
+}

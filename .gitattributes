@@ -1,0 +1,14 @@
+# Binary weather caches are stored with Git LFS.  GitHub clones receive the
+# actual files when Git LFS is installed, allowing the downloader to resume.
+data/strong_convection/raw_era5/**/*.nc filter=lfs diff=lfs merge=lfs -text
+data/strong_convection/**/*.parquet filter=lfs diff=lfs merge=lfs -text
+data/intermediate/city_coordinates.parquet filter=lfs diff=lfs merge=lfs -text
+
+# Keep common text artifacts normalized across Windows/Linux.
+*.py text eol=lf
+*.md text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.csv text eol=lf

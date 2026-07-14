@@ -1,0 +1,48 @@
+geocoding_api: https://geocoding-api.open-meteo.com/v1/search
+historical_weather_api: https://archive-api.open-meteo.com/v1/archive
+model: era5_land
+api_model_parameter: models
+timezone: Asia/Shanghai
+data_start_date: 1990-01-01
+primary_baseline_start: 1991-01-01
+primary_baseline_end: 2020-12-31
+event_start_date: 2019-01-01
+geocoding_count: 20
+request_chunk_years: 5
+request_timeout_seconds: 180
+request_max_retries: 8
+request_sleep_seconds: 15
+threshold_window_days: 5
+minimum_threshold_samples: 120
+quantile_method: linear
+wet_day_threshold_mm: 0.1
+minimum_valid_hours_per_day: 20
+daily_crosscheck_tolerance_c: 1.0
+latest_date_lag_days: 6
+latest_date_probe_days: 14
+hourly_variables:
+  - temperature_2m
+  - apparent_temperature
+  - relative_humidity_2m
+  - dew_point_2m
+  - precipitation
+  - rain
+  - weather_code
+  - wind_speed_10m
+  - wind_gusts_10m
+daily_variables:
+  - temperature_2m_max
+  - temperature_2m_min
+  - apparent_temperature_max
+  - apparent_temperature_min
+  - precipitation_sum
+  - rain_sum
+  - precipitation_hours
+  - wind_speed_10m_max
+  - wind_gusts_10m_max
+  - weather_code
+thunderstorm_weather_codes: [95, 96, 99]
+cell_selection: land
+temperature_unit: celsius
+wind_speed_unit: ms
+precipitation_unit: mm

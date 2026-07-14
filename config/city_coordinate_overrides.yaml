@@ -1,0 +1,10 @@
+# 人工覆盖优先于地理编码 API。仅在核验候选后填写。
+# 示例：
+# 武汉市:
+#   latitude: 30.5928
+#   longitude: 114.3055
+#   elevation: 23
+#   timezone: Asia/Shanghai
+#   note: "人工核验来源与日期"
+{}
+

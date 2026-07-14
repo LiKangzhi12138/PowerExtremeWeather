@@ -1,0 +1,77 @@
+# Python / virtual environments
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# IDE / operating system
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Credentials and local environment files
+.cdsapirc
+.env
+.env.*
+!.env.example
+*credentials*.json
+*secrets*.json
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.part
+*.bak
+~$*
+
+# ---------------------------------------------------------------------------
+# Data policy
+# ---------------------------------------------------------------------------
+# Ignore every legacy dataset by default. This prevents Open-Meteo high/low
+# temperature caches, daily tables, thresholds and event results from entering
+# Git history.
+data/**
+
+# Keep the independently downloaded strong-convection ERA5 progress so another
+# clone can resume from the existing validated .nc + .ok.json atomic caches.
+!data/strong_convection/
+!data/strong_convection/**
+
+# Runtime logs and machine-specific access checks are reproducible and may
+# contain local paths; they are intentionally not published.
+data/strong_convection/logs/**
+data/strong_convection/metadata/cds_access_check.json
+data/strong_convection/**/*.part
+data/strong_convection/**/*.tmp
+
+# The confirmed coordinate table is a required, non-weather input. Keeping it
+# guarantees identical regional bounds, city hash and cache keys after clone.
+!data/intermediate/
+data/intermediate/**
+!data/intermediate/city_coordinates.parquet
+
+# ---------------------------------------------------------------------------
+# Generated outputs
+# ---------------------------------------------------------------------------
+# Do not publish historical high/low weather workbooks, Parquet results,
+# reports or plots. Preserve only reusable Python helper code under
+# output/report_support because the repository is intended to contain all code.
+output/**
+!output/report_support/
+!output/report_support/**/
+!output/report_support/**/*.py
+
+# Office lock files are always local.
+~$*.xlsx
+~$*.xls
+~$*.docx
+

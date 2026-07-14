@@ -1,0 +1,27 @@
+{
+  "method_version": "strong-convection-proxy-era5-v1.1",
+  "formal_name": "强对流代理事件",
+  "data_source": "Copernicus Climate Data Store ERA5 hourly single levels",
+  "selected_dataset": "reanalysis-era5-single-levels",
+  "dataset_selection_reason": "四项核心变量使用同一 ERA5 single-levels 数据集；不自动切换到 time-series 产品。",
+  "core_variables": [
+    "total_precipitation",
+    "10m_u_component_of_wind",
+    "10m_v_component_of_wind",
+    "instantaneous_10m_wind_gust"
+  ],
+  "timezone": "Asia/Shanghai",
+  "research_period": [
+    "1990-01-01",
+    "2026-07-07"
+  ],
+  "baseline_period": [
+    "1991-01-01",
+    "2020-12-31"
+  ],
+  "daily_usability": "每个本地自然日降水、U、V、阵风均为 24 个有效小时，否则全部强对流日指标为 NaN 且不参与阈值/判定。",
+  "precipitation": "总降水 m 转 mm；仅在返回 forecast_reference_time 和递增 step 证明为累计序列时差分。",
+  "quantile_interpolation": "linear",
+  "wet_day_rule": "降水阈值样本仅使用 daily_precip_mm >= 1.0 的严格有效湿日。",
+  "event_interpretation": "基于降水和近地面风场的强对流风险代理，不能等同雷暴、雷电、冰雹、龙卷或已确认灾害。"
+}

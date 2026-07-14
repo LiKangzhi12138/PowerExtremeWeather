@@ -1,0 +1,51 @@
+provinces:
+  河南省: [三门峡市, 驻马店市, 郑州市, 南阳市, 信阳市]
+  湖南省: [湘潭市, 常德市, 长沙市]
+  湖北省: [武汉市, 恩施土家族苗族自治州, 黄石市, 荆门市, 襄阳市, 孝感市, 宜昌市, 荆州市, 咸宁市]
+  江西省: [抚州市, 九江市, 南昌市]
+
+aliases:
+  三门峡市: [三门峡, Sanmenxia]
+  驻马店市: [驻马店, Zhumadian]
+  郑州市: [郑州, Zhengzhou]
+  南阳市: [南阳, Nanyang]
+  信阳市: [信阳, Xinyang]
+  湘潭市: [湘潭, Xiangtan]
+  常德市: [常德, Changde]
+  长沙市: [长沙, Changsha]
+  武汉市: [武汉, Wuhan]
+  恩施土家族苗族自治州: [恩施州, 恩施, Enshi]
+  黄石市: [黄石, Huangshi]
+  荆门市: [荆门, Jingmen]
+  襄阳市: [襄阳, Xiangyang]
+  孝感市: [孝感, Xiaogan]
+  宜昌市: [宜昌, Yichang]
+  荆州市: [荆州, Jingzhou]
+  咸宁市: [咸宁, Xianning]
+  抚州市: [抚州, Fuzhou]
+  九江市: [九江, Jiujiang]
+  南昌市: [南昌, Nanchang]
+
+receiving_cities:
+  - 三门峡市
+  - 湘潭市
+  - 驻马店市
+  - 武汉市
+  - 郑州市
+  - 恩施土家族苗族自治州
+  - 抚州市
+  - 南阳市
+  - 黄石市
+
+lines:
+  - {name: 南阳—荆门, start: 南阳市, end: 荆门市}
+  - {name: 襄阳—信阳, start: 襄阳市, end: 信阳市}
+  - {name: 孝感—信阳, start: 孝感市, end: 信阳市}
+  - {name: 驻马店—武汉, start: 驻马店市, end: 武汉市}
+  - {name: 宜昌—常德, start: 宜昌市, end: 常德市}
+  - {name: 荆州—常德, start: 荆州市, end: 常德市}
+  - {name: 荆门—长沙, start: 荆门市, end: 长沙市}
+  - {name: 黄石—九江, start: 黄石市, end: 九江市}
+  - {name: 咸宁—南昌, start: 咸宁市, end: 南昌市}
+  - {name: 南昌—长沙, start: 南昌市, end: 长沙市}
+
